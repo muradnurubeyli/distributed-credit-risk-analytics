@@ -1,0 +1,284 @@
+{
+  "logistic_application_only": {
+    "areaUnderROC": 0.7342380053859947,
+    "areaUnderPR": 0.20836027473343283,
+    "precision": 0.15727156941365159,
+    "recall": 0.6641434262948207,
+    "f1": 0.2543193867042984,
+    "true_positive": 3334,
+    "false_positive": 17865,
+    "false_negative": 1686,
+    "true_negative": 38483,
+    "fit_seconds": 13.401719965000666,
+    "top_features": [
+      [
+        "EXT_SOURCE_3_imputed",
+        -0.46118355355990803
+      ],
+      [
+        "EXT_SOURCE_2_imputed",
+        -0.395185674065309
+      ],
+      [
+        "EXT_SOURCE_1_imputed",
+        -0.1891710369426909
+      ],
+      [
+        "employed_years_imputed",
+        -0.1684638643451388
+      ],
+      [
+        "NAME_INCOME_TYPE_vector_Pensioner",
+        -0.088654604208669
+      ],
+      [
+        "NAME_EDUCATION_TYPE_vector_Higher education",
+        -0.08028228727387536
+      ],
+      [
+        "OCCUPATION_TYPE_vector_Drivers",
+        0.07379461818332435
+      ],
+      [
+        "REGION_RATING_CLIENT_imputed",
+        0.0712963106069823
+      ],
+      [
+        "NAME_EDUCATION_TYPE_vector_Secondary / secondary special",
+        0.06944998782863526
+      ],
+      [
+        "annuity_to_income_imputed",
+        0.06502821192746235
+      ],
+      [
+        "NAME_CONTRACT_TYPE_vector_Revolving loans",
+        -0.06019195469105776
+      ],
+      [
+        "NAME_CONTRACT_TYPE_vector_Cash loans",
+        0.060191954690860014
+      ],
+      [
+        "NAME_INCOME_TYPE_vector_Working",
+        0.059088588152229664
+      ],
+      [
+        "OCCUPATION_TYPE_vector_Core staff",
+        -0.05804767211488526
+      ],
+      [
+        "FLAG_OWN_CAR_vector_Y",
+        -0.04871649215657156
+      ],
+      [
+        "FLAG_OWN_CAR_vector_N",
+        0.048716492156516154
+      ],
+      [
+        "OCCUPATION_TYPE_vector_Accountants",
+        -0.047160900276957296
+      ],
+      [
+        "OCCUPATION_TYPE_vector_Laborers",
+        0.044919739589891775
+      ],
+      [
+        "AMT_ANNUITY_imputed",
+        0.04436124480710543
+      ],
+      [
+        "AMT_CREDIT_imputed",
+        -0.043284063378744235
+      ]
+    ]
+  },
+  "logistic_all_features": {
+    "areaUnderROC": 0.7484147123439231,
+    "areaUnderPR": 0.22216767033254856,
+    "precision": 0.16434131296813043,
+    "recall": 0.6687250996015937,
+    "f1": 0.26384249616850713,
+    "true_positive": 3357,
+    "false_positive": 17070,
+    "false_negative": 1663,
+    "true_negative": 39278,
+    "fit_seconds": 7.67722412799958,
+    "top_features": [
+      [
+        "EXT_SOURCE_3_imputed",
+        -0.39071117159096747
+      ],
+      [
+        "EXT_SOURCE_2_imputed",
+        -0.38691598366240537
+      ],
+      [
+        "EXT_SOURCE_1_imputed",
+        -0.1865696870087295
+      ],
+      [
+        "card_utilisation_imputed",
+        0.17013142262052752
+      ],
+      [
+        "instalment_late_share_imputed",
+        0.16976869725638338
+      ],
+      [
+        "bureau_loans_imputed",
+        -0.1614369824666128
+      ],
+      [
+        "employed_years_imputed",
+        -0.15600272672305515
+      ],
+      [
+        "bureau_active_loans_imputed",
+        0.1373537631893822
+      ],
+      [
+        "previous_refused_share_imputed",
+        0.10480431489009968
+      ],
+      [
+        "pos_months_imputed",
+        -0.09735009061961603
+      ],
+      [
+        "REGION_RATING_CLIENT_imputed",
+        0.08049246084550114
+      ],
+      [
+        "NAME_INCOME_TYPE_vector_Pensioner",
+        -0.07979156026338721
+      ],
+      [
+        "NAME_EDUCATION_TYPE_vector_Higher education",
+        -0.07839493884498562
+      ],
+      [
+        "OCCUPATION_TYPE_vector_Drivers",
+        0.07197798957633457
+      ],
+      [
+        "NAME_EDUCATION_TYPE_vector_Secondary / secondary special",
+        0.07021590178745425
+      ],
+      [
+        "instalments_imputed",
+        -0.06778409914132565
+      ],
+      [
+        "previous_applications_imputed",
+        0.06596802560890165
+      ],
+      [
+        "annuity_to_income_imputed",
+        0.06229660151437625
+      ],
+      [
+        "NAME_INCOME_TYPE_vector_Working",
+        0.05849915649715138
+      ],
+      [
+        "OCCUPATION_TYPE_vector_Core staff",
+        -0.058348656530604115
+      ]
+    ]
+  },
+  "gbt_all_features": {
+    "areaUnderROC": 0.7482471547755172,
+    "areaUnderPR": 0.23281878238354753,
+    "precision": 0.16369514572338706,
+    "recall": 0.6858565737051793,
+    "f1": 0.2643073734310828,
+    "true_positive": 3443,
+    "false_positive": 17590,
+    "false_negative": 1577,
+    "true_negative": 38758,
+    "fit_seconds": 15.607242258000042,
+    "top_features": [
+      [
+        "EXT_SOURCE_3_imputed",
+        0.08770479481745837
+      ],
+      [
+        "EXT_SOURCE_1_imputed",
+        0.07094397222147893
+      ],
+      [
+        "EXT_SOURCE_2_imputed",
+        0.070122859377933
+      ],
+      [
+        "card_utilisation_imputed",
+        0.0686780427805463
+      ],
+      [
+        "age_years_imputed",
+        0.056533305438239624
+      ],
+      [
+        "instalment_late_share_imputed",
+        0.053596444879962075
+      ],
+      [
+        "employed_years_imputed",
+        0.052368723255318335
+      ],
+      [
+        "previous_refused_share_imputed",
+        0.05110844805480249
+      ],
+      [
+        "AMT_CREDIT_imputed",
+        0.04924581280162505
+      ],
+      [
+        "NAME_EDUCATION_TYPE_vector_Higher education",
+        0.041781839276674664
+      ],
+      [
+        "pos_months_imputed",
+        0.040597505097475076
+      ],
+      [
+        "AMT_ANNUITY_imputed",
+        0.028511567798849995
+      ],
+      [
+        "bureau_debt_total_imputed",
+        0.0276316732664668
+      ],
+      [
+        "bureau_loans_imputed",
+        0.02628509148371975
+      ],
+      [
+        "annuity_to_income_imputed",
+        0.022030791973153895
+      ],
+      [
+        "instalments_imputed",
+        0.021552806826165404
+      ],
+      [
+        "instalment_avg_days_late_imputed",
+        0.0195777869479444
+      ],
+      [
+        "previous_avg_credit_imputed",
+        0.015235994245330772
+      ],
+      [
+        "NAME_EDUCATION_TYPE_vector_Secondary / secondary special",
+        0.015017484501624752
+      ],
+      [
+        "NAME_CONTRACT_TYPE_vector_Cash loans",
+        0.014161661928854201
+      ]
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+case,median_seconds,min_seconds,max_seconds,shuffle_bytes
+2 partitions,17.97,17.82,18.07,14059058
+6 partitions,17.81,17.54,18.28,14067979
+24 partitions,18.93,18.27,21.27,14113321
+96 partitions,20.98,20.82,21.32,14278864
+384 partitions,24.57,23.98,24.77,14826663

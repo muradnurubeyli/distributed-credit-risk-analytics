@@ -1,0 +1,50 @@
+name: riskbytes
+
+x-node: &node
+  image: riskbytes-hadoop
+  restart: unless-stopped
+  environment:
+    HADOOP_HEAPSIZE_MAX: 512m
+
+# HDFS lives inside the containers: `down` wipes it and `make load` restores it
+services:
+  namenode:
+    <<: *node
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    command: namenode
+    hostname: namenode
+    ports: ["19870:9870"]
+
+  resourcemanager:
+    <<: *node
+    command: resourcemanager
+    hostname: resourcemanager
+    ports: ["18088:8088"]
+
+  # no fixed hostname or volume, so it can be scaled with --scale worker=N
+  worker:
+    <<: *node
+    command: worker
+    depends_on: [namenode, resourcemanager]
+    cpus: 2.5
+
+  history:
+    <<: *node
+    command: history
+    hostname: history
+    depends_on: [namenode]
+    ports: ["29888:19888", "18080:18080"]
+
+  client:
+    <<: *node
+    command: sleep infinity
+    hostname: client
+    depends_on: [namenode, resourcemanager]
+    volumes:
+      - ./spark:/app/spark
+      - ./scripts:/app/scripts
+      - ./tests:/app/tests
+      - ./results:/app/results
+      - ./data:/data:ro

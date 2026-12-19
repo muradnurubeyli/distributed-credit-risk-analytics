@@ -1,0 +1,4 @@
+**
+!docker/**
+!mapreduce/pom.xml
+!mapreduce/src/**

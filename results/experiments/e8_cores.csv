@@ -1,0 +1,10 @@
+case,median_seconds,min_seconds,max_seconds,shuffle_bytes
+features 1 cores,37.22,36.71,37.26,
+dataframe 1 cores,17.03,16.95,18.08,13174390
+training 1 cores,38.35,37.99,39.12,
+features 2 cores,30.15,29.72,32.3,
+dataframe 2 cores,15.68,14.65,15.8,13174390
+training 2 cores,33.01,32.67,33.02,
+features 3 cores,29.18,28.92,29.32,
+dataframe 3 cores,16.36,16.12,17.1,13174390
+training 3 cores,34.87,33.68,35.59,

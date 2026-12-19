@@ -1,0 +1,4 @@
+case,median_seconds,min_seconds,max_seconds,shuffle_bytes
+mapreduce,17.43,16.55,18.55,45176634
+rdd,20.21,19.52,20.73,9619238
+dataframe,15.98,15.88,18.17,14067979

@@ -1,0 +1,10 @@
+data/
+docs/
+target/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.pdf
+.claude/
+!report/*.pdf
+deliverables/

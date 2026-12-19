@@ -1,0 +1,13 @@
+case,median_seconds,min_seconds,max_seconds,shuffle_bytes
+mapreduce 3 workers,18.5,17.53,18.54,45176634
+dataframe 3 workers,20.9,18.36,21.06,14067979
+training 3 workers,39.58,35.22,41.49,
+mapreduce 2 workers,19.59,18.59,19.74,45176634
+dataframe 2 workers,17.08,16.69,18.17,13174390
+training 2 workers,36.55,32.96,36.86,
+mapreduce 1 workers,30.53,26.52,30.57,45176634
+dataframe 1 workers,16.87,16.73,19.14,13174390
+training 1 workers,35.33,35.19,35.83,
+features 3 workers,36.11,33.01,38.17,
+features 2 workers,33.33,30.7,33.73,
+features 1 workers,35.99,34.56,37.68,
