@@ -5,6 +5,8 @@
 **Team RiskBytes** · INFT 4836 Intro to Big Data Analytics · Fall 2026
 Gunel Zeynalzada · Sanan Bakirov · Mehriban Huseynli · Murad Ismayilov · Narmin Rahimli
 
+**Deliverables:** [Final report (PDF)](report/RiskBytes_Final_Report.pdf) · [Slides (PDF)](slides/RiskBytes_Slides.pdf) · [Slides (PowerPoint)](slides/RiskBytes_Slides.pptx)
+
 New to the code? Start with [Before reading the source code](guides/before-reading-the-source.md).
 
 ---
@@ -374,6 +376,8 @@ With one-core executors (E8) Spark does speed up from one to two cores, then lev
 ├── spark/riskbytes/     # PySpark package: tables, features, model, jobs
 ├── scripts/             # load, pipeline and experiment runners
 ├── tests/               # Python tests and sample data generator
+├── report/              # final report (Word and PDF)
+├── slides/              # presentation slides
 ├── results/             # charts, tables, metrics
 ├── guides/              # reading order, performance and scaling
 ├── data/                # CSV files (not in git)
